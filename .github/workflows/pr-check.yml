@@ -31,7 +31,7 @@ jobs:
           version: 3.9.0.2
 
       - name: Setup DuckDB action
-        uses: opt-nc/setup-duckdb-action@69cdd8ddbc31d02a76e4b733fdfad3b19123a3e7
+        uses: opt-nc/setup-duckdb-action@22132a85b3becf964d0cde69af578453248c09bb
 
       - id: install-schemacrawler
         name: Install SchemaCrawler
